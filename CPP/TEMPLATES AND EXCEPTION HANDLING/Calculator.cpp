@@ -28,13 +28,13 @@ int main()
 {
     Calculator<int> c1;
 
-    cout << "Integer Values:\n";
+    cout << "Integer Values:";
     c1.input();
     c1.display();
 
     Calculator<float> c2;
 
-    cout << "\nFloating Point Values:\n";
+    cout << "Floating Point Values:";
     c2.input();
     c2.display();
 
